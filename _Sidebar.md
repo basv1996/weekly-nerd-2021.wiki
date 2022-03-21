@@ -14,7 +14,7 @@
 | 6 april  | x |
 | 13 april  | Chanel |
 | 20 april  | Léonie Watson |
-| 27 april  | Rian Rietveld |
+| 27 april  | Koningsdag|
 | 11 mei  | x |
 | 18 mei  | x |
 | 25 mei  | Weekly Mingle |

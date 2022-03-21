@@ -1,8 +1,4 @@
 # Weekly Nerd
-* [#1 - Cyd Stumpel](https://github.com/basv1996/Matching-application/wiki/Ideas-&-Concept) 
-* [#1 - Cyd Stumpel](https://github.com/basv1996/Matching-application/wiki/PT---week-1#job-stories)
-
-
 | Datum  | Spreker |
 |---|---|
 | 9 februari  | Cyd Stumpel - Creative Developer |

@@ -1,5 +1,5 @@
 # Artikelen
-[artikel 1](https://www.google.nl)
+[Toegankelijkheid](https://github.com/basv1996/weekly-nerd-2021/wiki/Weekly-Nerd-Article---Web-Accessibility)
 
 # Weekly Nerd
 | Datum  | Spreker |

@@ -1,4 +1,4 @@
-#Fenna de Wilde
+# Fenna de Wilde
 Wegens persoonlijke omstandigheden kon ik niet de weekly nerd van Fenna bijwonen. Daarom schrijf ik een stuk over Bram waar ik wel bij was.
 
 ## Wat is de cascade?

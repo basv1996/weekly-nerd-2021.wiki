@@ -5,8 +5,8 @@
 | Datum  | Spreker |
 |---|---|
 | 9 februari  | [Cyd Stumpel - Creative Developer](https://github.com/basv1996/weekly-nerd-2021/wiki/Cyd-Stumpel---Creative-Developer) |
-| 16 februari  | Alvaro Montoro |
-| 2 maart  | Fenna de Wilde |
+| 16 februari  | [Alvaro Montoro](https://github.com/basv1996/weekly-nerd-2021/wiki/Alvaro-Montoro) |
+| 2 maart  | [Bram van Damme]() |
 | 9 maart  | x |
 | 16 maart  | Rik Schennink |
 | 23 maart  | Krijn Hoetmer |

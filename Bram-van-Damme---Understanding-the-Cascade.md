@@ -10,7 +10,7 @@ Een selector zijn "Sepcificity" kan je bereken voor een element door middel van 
 - B: Het aantal classes, attributen en psuedo classes selectoren
 - C: Het aantal type en psuedo element selectoren.
 
-###Voorbeeld
+### Voorbeeld
 ```
 #sidebar ul.secondary li > a
 Er is 1 ID selector, 1 class en 3 element selectoren
@@ -23,3 +23,6 @@ Er is 0 ID selector, 1 class & 1 psuedo class selector en 1 element selector
 ```
 
 Om de specificity te berekenen van een selector zijn er verschillende tools online die je hiermee kunnen helpen. 
+
+## Layers
+Met de Cascade lagen kan je single-origin stijlen in verschillende lagen knippen, tevens kan je die prioriteit van elke laag aanduiden. Layers worden van boven naar beneden gelezen. Het is ook mogelijk om layers te nesten in elkaar.

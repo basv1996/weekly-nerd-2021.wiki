@@ -9,7 +9,7 @@
 | 2 maart  | [Bram van Damme](https://github.com/basv1996/weekly-nerd-2021/wiki/Bram-van-Damme---Understanding-the-Cascade) |
 | 9 maart  | Beoordelingsweek |
 | 16 maart  | Project 1 week |
-| 23 maart  | Krijn Hoetmer |
+| 23 maart  | [Krijn Hoetmer](https://github.com/basv1996/weekly-nerd-2021/wiki/Krijn-Hoetmer) |
 | 30 maart  | Vitaly Friedman |
 | 6 april  | x |
 | 13 april  | Chanel |

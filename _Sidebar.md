@@ -10,7 +10,7 @@
 | 9 maart  | Beoordelingsweek |
 | 16 maart  | Project 1 week |
 | 23 maart  | [Krijn Hoetmer](https://github.com/basv1996/weekly-nerd-2021/wiki/Krijn-Hoetmer) |
-| 30 maart  | Vitaly Friedman |
+| 30 maart  | [Vitaly Friedman](https://github.com/basv1996/weekly-nerd-2021/wiki/Vitaly-Friedman) |
 | 6 april  | x |
 | 13 april  | Chanel |
 | 20 april  | Léonie Watson |

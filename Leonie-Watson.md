@@ -24,3 +24,7 @@ Sommige acroniemen worden per letter uitgesproken maar sommige als normale woord
 3. Grammatica
 
 Gebruik de grammatica zoals je op school zou gebruiken.
+
+4. Nummers
+
+Sommige screen readers zullen nummers achter elkaar uitspreken als een datum.

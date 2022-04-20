@@ -6,4 +6,8 @@ Léonie is onder meer medeorganisator van de conferentie Inclusive Design 24 (#i
 
 Léonie heeft een disadvantage, ze kan niet zien. Hierom wilt ze ervoor zorgen dat ze een goede experience kan krijgen op het web.
 
-## Accesibilty
+## screen readers
+Er zijn verschillende screen readers. Er is door de jaren heen veel veranderd aan de stemmen van de screenreaders. Het klinkt minder robot-achtig en je kan tegenwoordig ook accenten geven aan de screenreader. Sinds kort hebben we de zogehete `generatie 7` stemmen. Deze stemmen klinken meer als een echt persoon.
+
+### Design
+

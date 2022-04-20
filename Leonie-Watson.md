@@ -28,3 +28,6 @@ Gebruik de grammatica zoals je op school zou gebruiken.
 4. Nummers
 
 Sommige screen readers zullen nummers achter elkaar uitspreken als een datum. Hier kan je niks aan doen.
+
+## Performance
+De snelheid van de screenreader staat op 30%, dit een moderate snelheid zoals iemand zou spreken. Leonie luisterd naar een snelheid van 80%. Dit is goed volgbaar voor haar en hierdoor kan ze veel sneller door de content heen.

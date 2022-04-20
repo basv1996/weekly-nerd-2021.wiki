@@ -27,4 +27,4 @@ Gebruik de grammatica zoals je op school zou gebruiken.
 
 4. Nummers
 
-Sommige screen readers zullen nummers achter elkaar uitspreken als een datum.
+Sommige screen readers zullen nummers achter elkaar uitspreken als een datum. Hier kan je niks aan doen.

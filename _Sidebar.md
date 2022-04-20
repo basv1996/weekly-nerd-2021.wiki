@@ -12,7 +12,7 @@
 | 23 maart  | [Krijn Hoetmer](https://github.com/basv1996/weekly-nerd-2021/wiki/Krijn-Hoetmer) |
 | 30 maart  | [Vitaly Friedman](https://github.com/basv1996/weekly-nerd-2021/wiki/Vitaly-Friedman) |
 | 6 april  | x |
-| 13 april  | Chanel |
+| 13 april  | [Chanel Mepschen](https://github.com/basv1996/weekly-nerd-2021/wiki/Chanel-Mepschen)|
 | 20 april  | [Léonie Watson](https://github.com/basv1996/weekly-nerd-2021/wiki/Leonie-Watson) |
 | 27 april  | Koningsdag|
 | 11 mei  | x |

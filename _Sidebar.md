@@ -13,7 +13,7 @@
 | 30 maart  | [Vitaly Friedman](https://github.com/basv1996/weekly-nerd-2021/wiki/Vitaly-Friedman) |
 | 6 april  | x |
 | 13 april  | Chanel |
-| 20 april  | Léonie Watson |
+| 20 april  | [Léonie Watson](https://github.com/basv1996/weekly-nerd-2021/wiki/Leonie-Watson) |
 | 27 april  | Koningsdag|
 | 11 mei  | x |
 | 18 mei  | x |

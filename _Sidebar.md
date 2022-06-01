@@ -17,7 +17,7 @@
 | 27 april  | Koningsdag|
 | 11 mei  | x |
 | 18 mei  | x |
-| 25 mei  | Weekly Mingle |
+| 25 mei  | [Weekly Mingle - Voorhoede](https://github.com/basv1996/weekly-nerd-2021/wiki/Weekly-mingle---Voorhoede) |
 | 1 juni  | Weekly Mingle |
 | 8 juni  | Weekly Mingle |
 | 15 juni  | Weekly Mingle |

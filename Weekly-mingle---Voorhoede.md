@@ -13,6 +13,8 @@ De voerhoede heeft het werkprocess opgedeeeld in 3 verschillende fases. Deze 3 s
 3. Delivery
 
 **Invetory:** Hier gaat het voorhoede van start met onderzoek naar wat er al bestaat. Welke verschillende technieken en oplossingen zijn er voor deze specifieke case.
+
 **Discovery:** Tijdens het discovery process worden de gevonden oplossingen uitgeprobeerd.
+
 **Delivery:** Dit is het 3e en laatste process en deze duurt ook het langst. Hier wordt er begonnen met he bouwen van de applicatie.
 

@@ -3,6 +3,8 @@
 
 [TypeScript](https://github.com/basv1996/weekly-nerd-2021/wiki/Weekly-Nerd-Article---TypeScript)
 
+[CSS Layers](https://github.com/basv1996/weekly-nerd-2021/wiki/Weekly-Nerd-Article---CSS-Layers-&-understanding-the-Cascade)
+
 # Weekly Nerd
 | Datum  | Spreker |
 |---|---|

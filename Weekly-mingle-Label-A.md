@@ -23,3 +23,7 @@ TypeScript is een open source programeertaal en kan gezien worden als JavaScript
 - Sneller coderen
 - Flexibele typing system
 - Standaard in de industrie
+
+# Wat heb ik geleerd?
+
+Ik heb tijdens deze weekly mingle een curus in TypeScript gekregen. Dit was super interressant en ik zou mij hier graag meer in willen verdiepen om dit beter te gaan begrijpen en onder de kn ie te krijgen. Hierom ga ik TypeScript verder onderzoeken en schrijf ik hier een [artikel]() over. 

@@ -8,8 +8,10 @@ Dept is een digital agency. Ze hebben klanten zoals fatboy, gant, tesla, burger 
 In 2021 heeft Dept een recordaantal Webby awards in de wacht gesleept met 16 wins en 23 nominaties.
 
 Dept maakt gebruikt van Jira. Dit is een online bord ingevuld met alle tickets voor een project.
-het motto van dept luidt:
-` big enough to **scope**, small enough to **care** `
+
+Het motto van dept luidt:
+> big enough to **scope**, small enough to **care** 
+
 
 # werkwijze / cases
 Dept heeft een website voor graduate school in Den Haag gemaakt. De haagse hogeschool kwam met de vraag naar Dept om een website te maken voor hun internationale studenten. 
